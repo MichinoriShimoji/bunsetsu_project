@@ -1,10 +1,11 @@
-# 文節はどのような単位か：補足資料とデータ
+# 文節はどのような単位か：データ
 
-下地理則による発表「文節はどのような単位か：平均と分布から捉える「まとまり」」の補足資料と、分析に使った前処理済みデータです。
+下地理則による発表「文節はどのような単位か：平均と分布から捉える「まとまり」」の分析に使った前処理済みデータです。
+
+補足資料は、論文版に改稿後、数値などの確認を全て完了したのちに公開します。
 
 | 内容 | ファイル |
 |---|---|
-| 補足資料（PDF） | [supplement/bunsetsu_supplement.pdf](supplement/bunsetsu_supplement.pdf) |
 | 前処理済み UD Japanese-GSD、1 行 1 文（8,100 文） | [data/matomonized_gsd_sentences.csv](data/matomonized_gsd_sentences.csv) |
 | 同、1 行 1 形態素（188,723 形態素） | [data/matomonized_gsd_morphemes.csv](data/matomonized_gsd_morphemes.csv) |
 | 列と記号の説明 | [data/README.md](data/README.md) |
