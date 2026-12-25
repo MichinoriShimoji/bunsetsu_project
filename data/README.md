@@ -38,7 +38,7 @@ UD Japanese-GSD r2.17 の全 8,100 文を、Zisk (2026) の一覧に沿って形
 
 この前処理済みデータ（Matomonized GSD、M-GSD）を使う場合は、必ず次のようにクレジットしてください。改変して使う場合や、一部だけを使う場合も同じです。
 
-> Shimoji, Michinori (2026) Matomonized Japanese GSD. https://github.com/MichinoriShimoji/bunsetsu_project
+> Shimoji, Michinori (2026) Matomonized Japanese (GSD) ver.1.0: a retokenized UD Japanese GSD with root, affix, and clitic boundary information. GitHub (https://github.com/MichinoriShimoji/bunsetsu_project)
 
 M-GSD は UD Japanese-GSD をもとにしているので、もとの [UD Japanese-GSD](https://github.com/UniversalDependencies/UD_Japanese-GSD) の出典もあわせて示してください。
 
