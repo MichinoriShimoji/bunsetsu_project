@@ -34,9 +34,19 @@ UD Japanese-GSD r2.17 の全 8,100 文を、Zisk (2026) の一覧に沿って形
 - 文語の動詞など、切らずに残した活用語が全 8,100 文で 133 件あります。
 - 自動変換の結果で、全件を人手で確認したものではありません。
 
+## 利用時のクレジット（必須）
+
+この前処理済みデータ（Matomonized GSD、M-GSD）を使う場合は、必ず次のようにクレジットしてください。改変して使う場合や、一部だけを使う場合も同じです。
+
+> Shimoji, Michinori (2026) Matomonized Japanese GSD. https://github.com/MichinoriShimoji/bunsetsu_project
+
+M-GSD は UD Japanese-GSD をもとにしているので、もとの [UD Japanese-GSD](https://github.com/UniversalDependencies/UD_Japanese-GSD) の出典もあわせて示してください。
+
 ## 出典とライセンス
 
 もとの資料は [UD Japanese-GSD](https://github.com/UniversalDependencies/UD_Japanese-GSD)（CC BY-SA 4.0）です。このデータはそれを改変したもの（形態素への分割と R・A・C の区分を追加、記号を除外）で、同じ [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) で提供します。
+
+**もとの文の権利について**　CC BY-SA 4.0 で提供されているのは、GSD の注釈の部分です。注釈の対象になった文（もとの文章）については、[GSD の README](https://github.com/UniversalDependencies/UD_Japanese-GSD#readme) に、Google は所有権も著作権も主張しないこと、一部またはすべての文が法域によっては著作権で保護されている可能性があることが記されています。このデータに含まれる文についても同じです。文そのものを利用するときは、この点に留意してください。データは現状のまま提供し、いかなる保証もしません。
 
 - Zisk, Matthew (2026) List of Japanese Functional Morphemes. 2026.07.28 版。
 - Shimoji, Michinori (2026) Matomonized UD Japanese: Retokenization and morphological feature annotation. Manuscript, Kyushu University.
