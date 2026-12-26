@@ -6,6 +6,7 @@
 
 | 内容 | ファイル |
 |---|---|
+| 発表スライド（筑紫日本語研究会、2026年12月27日） | [発表スライド.pdf](%E7%99%BA%E8%A1%A8%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89.pdf) |
 | 前処理済み UD Japanese-GSD、1 行 1 文（8,100 文） | [data/matomonized_gsd_sentences.csv](data/matomonized_gsd_sentences.csv) |
 | 同、1 行 1 形態素（188,723 形態素） | [data/matomonized_gsd_morphemes.csv](data/matomonized_gsd_morphemes.csv) |
 | 列と記号の説明 | [data/README.md](data/README.md) |
